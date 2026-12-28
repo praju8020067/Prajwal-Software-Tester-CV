@@ -41,7 +41,7 @@ Software Tester | Project Assistant
 
 ## CV
 
-[View / Download My Resume](Prajwal_Software_Tester_CV.pdf.pdf)
+[View / Download My Resume](Prajwal_Software_Tester_CV.pdf)
 
 ## Contact
 

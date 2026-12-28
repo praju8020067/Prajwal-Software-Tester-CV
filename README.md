@@ -45,4 +45,4 @@ Software Tester | Project Assistant
 
 ## Contact
 
-For professional opportunities and collaboration, please connect with me through LinkedIn or email.
+For professional opportunities and collaboration, please connect with me through LinkedIn (https://www.linkedin.com/in/prajwal-067-gowda) or email (prajugowda067@gmail.com).
